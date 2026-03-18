@@ -1,0 +1,16 @@
+{
+  "short_name": "BoardReady",
+  "name": "BoardReady App",
+  "icons": [
+    {
+      "src": "boardready_icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#007AFF",
+  "background_color": "#F2F2F7"
+}
